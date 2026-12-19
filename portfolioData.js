@@ -1,31 +1,38 @@
-// Edit this file to update your portfolio content. Keep the structure and commas valid.
+
+// Edit this file to update your portfolio content.
+// Keep the structure and commas valid.
+
 window.portfolioData = {
   "personal": {
     "name": "Sanchit Kandhare",
     "fullName": "Sanchit Santosh Kandhare",
-    "title": "AI & Data Science Engineer",
+    "title": "AI & Data Science Student",
     "email": "sanchitkandhare@gmail.com",
     "location": "Pune, Maharashtra, India",
-    "photo": "assets/images/profile.webp",
-    "resume": "assets/resume/Sanchit_Kandhare_Resume.pdf",
+    "photo": "profile.webp",
+    "resume": "Sanchit_Kandhare_Resume.pdf",
     "linkedin": "",
-    "github": "",
+    "github": "https://github.com/sanchitkandhare2007",
     "instagram": ""
   },
-  "about": "I am an aspiring Artificial Intelligence and Data Science Engineer passionate about technology, programming and innovation. I enjoy exploring AI, developing creative solutions and building projects that solve real-world problems. I am continuously learning new technologies and improving my technical skills to grow as an engineer.",
+
+  "about": "I am Sanchit Santosh Kandhare, a B.Tech Artificial Intelligence and Data Science student at Dr. D. Y. Patil College of Engineering & Innovation, Talegaon. I am passionate about Artificial Intelligence, programming, data analytics and web development. I enjoy learning new technologies, building practical projects and finding innovative solutions to real-world problems. My goal is to continuously improve my technical knowledge and grow as a skilled technology professional.",
+
   "roles": [
-    "AI & Data Science Engineer",
+    "AI & Data Science Student",
     "Python Programmer",
     "Web Development Enthusiast",
-    "Aspiring Data Analyst"
+    "Aspiring Data Analyst",
+    "Technology Enthusiast"
   ],
+
   "education": [
     {
       "qualification": "B.Tech",
       "field": "Artificial Intelligence and Data Science",
-      "institution": "Savitribai Phule Pune University (SPPU)",
+      "institution": "Dr. D. Y. Patil College of Engineering & Innovation, Talegaon (SPPU)",
       "details": "Semester 1: 9.14 SGPA · Semester 2: 9.82 SGPA · Semester 3: 10.00 SGPA",
-      "year": "2026"
+      "year": "2025 – 2029"
     },
     {
       "qualification": "HSC – Science",
@@ -42,9 +49,10 @@ window.portfolioData = {
       "year": "2023"
     }
   ],
+
   "skills": [
     {
-      "group": "Programming",
+      "group": "Programming Languages",
       "items": [
         "C",
         "C++",
@@ -56,27 +64,30 @@ window.portfolioData = {
       "group": "Web Development",
       "items": [
         "HTML",
-        "CSS"
+        "CSS",
+        "JavaScript"
       ]
     },
     {
-      "group": "Tools & Other Skills",
+      "group": "Tools & Technologies",
       "items": [
         "Microsoft Word",
         "Microsoft Excel",
-        "PowerPoint",
+        "Microsoft PowerPoint",
         "Microsoft Access",
-        "MS-CIT",
-        "Data Analytics (Learning)"
+        "Data Analytics",
+        "Artificial Intelligence"
       ]
     }
   ],
+
   "projects": [
     {
       "name": "City Pulse AI",
-      "description": "An AI-based city exploration platform to discover tourist attractions, restaurants, hotels, budget-friendly places and safe navigation routes.",
+      "description": "An AI-powered city exploration platform designed to help users discover tourist attractions, restaurants, hotels, budget-friendly places and safer navigation routes. The platform aims to make city exploration smarter and easier.",
       "tags": [
-        "AI",
+        "Artificial Intelligence",
+        "Web Development",
         "City Exploration",
         "Navigation"
       ],
@@ -84,19 +95,50 @@ window.portfolioData = {
       "demo": ""
     },
     {
+      "name": "PawConnect AI",
+      "description": "An AI-based animal rescue, adoption and lost pet matching platform. It connects people with animals needing help through animal reporting, adoption discovery and volunteer support.",
+      "tags": [
+        "Artificial Intelligence",
+        "Animal Welfare",
+        "Web Development",
+        "Social Impact"
+      ],
+      "github": "",
+      "demo": ""
+    },
+    {
       "name": "AI Loan Eligibility Checker",
-      "description": "A Python-based system that evaluates loan eligibility using CIBIL score, monthly salary, existing EMI, income and other financial details.",
+      "description": "A Python-based loan eligibility checking project that evaluates financial information such as monthly income, CIBIL score and existing EMI to help assess loan eligibility.",
       "tags": [
         "Python",
+        "Financial Technology",
         "CIBIL Score",
-        "EMI",
-        "Eligibility"
+        "Data Analysis"
       ],
       "github": "",
       "demo": ""
     }
   ],
-  "certificates": [],
+
+  "certificates": [
+    {
+      "name": "Python for Data Science",
+      "issuer": "Course Certification"
+    },
+    {
+      "name": "Introduction to Artificial Intelligence",
+      "issuer": "Course Certification"
+    },
+    {
+      "name": "Cybersecurity",
+      "issuer": "Course Certification"
+    },
+    {
+      "name": "Python AI",
+      "issuer": "Course Certification"
+    }
+  ],
+
   "activities": [
     "Speech Competition Participation",
     "Content Writing",
@@ -105,11 +147,14 @@ window.portfolioData = {
     "Digital Content Creation",
     "Digital Poster Design"
   ],
+
   "personalSkills": [
     "Communication Skills",
     "Teamwork and Collaboration",
-    "Creativity",
+    "Creativity and Innovation",
     "Dedication and Commitment",
+    "Problem Solving",
+    "Adaptability",
     "Individual and Team Working"
   ]
 };
