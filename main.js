@@ -192,55 +192,94 @@
       list.appendChild(card);
     });
 
-    // CERTIFICATES
+    // CLICKABLE CERTIFICATES
     const certs = data.certificates || [];
+    const certificateList = $("certificatesList");
 
     if ($("certificateEmpty")) {
       $("certificateEmpty").hidden = certs.length > 0;
     }
 
-    certs.forEach((cert) => {
-      const list = $("certificatesList");
-      if (!list) return;
+    if (certificateList) {
+      certs.forEach((cert) => {
+        const imagePath = cert.image || cert.imageUrl;
+        const certificateTitle = cert.title || cert.name || "Certificate";
 
-      const card = document.createElement("article");
-      card.className = "certificate-card";
+        const card = document.createElement("article");
+        card.className = "certificate-card";
 
-      const image = cert.image || cert.imageUrl;
+        // Make the complete certificate card clickable
+        if (imagePath) {
+          card.classList.add("certificate-clickable");
+          card.setAttribute("role", "link");
+          card.setAttribute("tabindex", "0");
+          card.setAttribute(
+            "aria-label",
+            `View full certificate: ${safeText(certificateTitle)}`
+          );
 
-      if (image) {
-        const img = document.createElement("img");
-        img.src = image;
-        img.alt =
-          `${safeText(cert.title || cert.name)} certificate`;
-        img.loading = "lazy";
-        card.appendChild(img);
-      }
+          const openCertificate = () => {
+            window.open(
+              imagePath,
+              "_blank",
+              "noopener,noreferrer"
+            );
+          };
 
-      const title = document.createElement("h3");
-      title.textContent =
-        safeText(cert.title || cert.name);
+          card.addEventListener("click", openCertificate);
 
-      const org = document.createElement("p");
-      org.textContent = [
-        cert.organization || cert.issuer,
-        cert.date
-      ].filter(Boolean).join(" · ");
+          card.addEventListener("keydown", (event) => {
+            if (
+              event.key === "Enter" ||
+              event.key === " "
+            ) {
+              event.preventDefault();
+              openCertificate();
+            }
+          });
+        }
 
-      card.append(title, org);
+        // Certificate image
+        if (imagePath) {
+          const img = document.createElement("img");
 
-      if (cert.link) {
-        const a = document.createElement("a");
-        a.className = "project-links";
-        a.href = cert.link;
-        a.target = "_blank";
-        a.rel = "noopener noreferrer";
-        a.textContent = "View Certificate ↗";
-        card.appendChild(a);
-      }
+          img.src = imagePath;
+          img.alt = `${safeText(certificateTitle)} certificate`;
+          img.loading = "lazy";
 
-      list.appendChild(card);
-    });
+          img.onerror = () => {
+            img.onerror = null;
+            img.alt = "Certificate image could not be loaded";
+            img.classList.add("certificate-image-error");
+          };
+
+          card.appendChild(img);
+        }
+
+        // Certificate title
+        const title = document.createElement("h3");
+        title.textContent = safeText(certificateTitle);
+
+        // Certificate organization and date
+        const org = document.createElement("p");
+        org.textContent = [
+          cert.organization || cert.issuer,
+          cert.date
+        ].filter(Boolean).join(" · ");
+
+        card.append(title, org);
+
+        // View certificate indicator
+        if (imagePath) {
+          const view = document.createElement("span");
+          view.className = "certificate-view";
+          view.textContent = "View Certificate ↗";
+          card.appendChild(view);
+        }
+
+        certificateList.appendChild(card);
+      });
+    }
 
     // ACTIVITIES
     (data.activities || []).forEach((activity) => {
