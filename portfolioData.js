@@ -1,6 +1,6 @@
 
-// Edit this file to update your portfolio content.
-// Keep the structure and commas valid.
+ // Edit this file to update your portfolio content.
+ // Keep the structure and commas valid.
 
 window.portfolioData = {
   "personal": {
@@ -122,20 +122,28 @@ window.portfolioData = {
 
   "certificates": [
     {
-      "name": "Python for Data Science",
-      "issuer": "Course Certification"
+      "title": "Introduction to Modern AI",
+      "organization": "Cisco Networking Academy",
+      "date": "23 September 2026",
+      "image": "certificates/cisco-introduction-to-modern-ai.jpg"
     },
     {
-      "name": "Introduction to Artificial Intelligence",
-      "issuer": "Course Certification"
+      "title": "Python with AI: Free Mini-Course",
+      "organization": "SkillEcted Campus Program",
+      "date": "12 October 2026",
+      "image": "certificates/skillected-python-with-ai.jpg"
     },
     {
-      "name": "Cybersecurity",
-      "issuer": "Course Certification"
+      "title": "Introduction to Cybersecurity Awareness",
+      "organization": "HP LIFE",
+      "date": "18 June 2026",
+      "image": "certificates/hp-life-cybersecurity-awareness.jpg"
     },
     {
-      "name": "Python AI",
-      "issuer": "Course Certification"
+      "title": "Python for Data Science",
+      "organization": "NPTEL - IIT Madras",
+      "date": "January–February 2026",
+      "image": "certificates/nptel-python-for-data-science.jpg"
     }
   ],
 
