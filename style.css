@@ -2,15 +2,15 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
-  --bg: #0a0e19;
-  --surface: #111827;
-  --surface2: #151e30;
-  --text: #f4f6fb;
-  --muted: #a1aabd;
-  --line: rgba(170,190,220,.16);
-  --accent: #9bafff;
-  --accent2: #6ee7d8;
-  --shadow: 0 24px 70px rgba(0,0,0,.25);
+  --bg: #0d1117;
+  --surface: #161b22;
+  --surface2: #212936;
+  --text: #f0f3f8;
+  --muted: #9ba7b4;
+  --line: rgba(255, 255, 255, 0.09);
+  --accent: #8ba4ff;
+  --accent2: #65d9c5;
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
 }
 
 * {
