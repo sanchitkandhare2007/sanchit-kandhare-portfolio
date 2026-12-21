@@ -1,4 +1,4 @@
-
+```javascript
 (() => {
   "use strict";
 
@@ -14,33 +14,20 @@
     return el;
   };
 
-  // SOCIAL LINKS
+  // SOCIAL LINKS - EMAIL ONLY
   function addSocialLinks(targetId) {
     const target = $(targetId);
     if (!target) return;
 
-    const links = [
-      ["Email", data.personal?.email
-        ? `mailto:${data.personal.email}` : ""],
-      ["LinkedIn", data.personal?.linkedin],
-      ["GitHub", data.personal?.github],
-      ["Instagram", data.personal?.instagram]
-    ];
+    const email = data.personal?.email;
 
-    links.forEach(([label, url]) => {
-      if (!url) return;
+    if (!email) return;
 
-      const a = document.createElement("a");
-      a.textContent = label;
-      a.href = url;
+    const a = document.createElement("a");
+    a.textContent = "Email";
+    a.href = `mailto:${email}`;
 
-      if (!url.startsWith("mailto:")) {
-        a.target = "_blank";
-        a.rel = "noopener noreferrer";
-      }
-
-      target.appendChild(a);
-    });
+    target.appendChild(a);
   }
 
   // RENDER PORTFOLIO CONTENT
@@ -170,20 +157,16 @@
       const links = document.createElement("div");
       links.className = "project-links";
 
-      [
-        ["GitHub", project.github],
-        ["Live Demo", project.demo]
-      ].forEach(([label, url]) => {
-        if (!url) return;
-
+      // Only display available live demo links.
+      // GitHub project links are intentionally hidden.
+      if (project.demo) {
         const a = document.createElement("a");
-        a.textContent = `${label} ↗`;
-        a.href = url;
+        a.textContent = "Live Demo ↗";
+        a.href = project.demo;
         a.target = "_blank";
         a.rel = "noopener noreferrer";
-
         links.appendChild(a);
-      });
+      }
 
       [number, title, desc, tags, links].forEach((node) => {
         card.appendChild(node);
@@ -208,7 +191,6 @@
         const card = document.createElement("article");
         card.className = "certificate-card";
 
-        // Make the complete certificate card clickable
         if (imagePath) {
           card.classList.add("certificate-clickable");
           card.setAttribute("role", "link");
@@ -239,7 +221,7 @@
           });
         }
 
-        // Certificate image
+        // CERTIFICATE IMAGE
         if (imagePath) {
           const img = document.createElement("img");
 
@@ -256,11 +238,11 @@
           card.appendChild(img);
         }
 
-        // Certificate title
+        // CERTIFICATE TITLE
         const title = document.createElement("h3");
         title.textContent = safeText(certificateTitle);
 
-        // Certificate organization and date
+        // ORGANIZATION AND DATE
         const org = document.createElement("p");
         org.textContent = [
           cert.organization || cert.issuer,
@@ -269,7 +251,7 @@
 
         card.append(title, org);
 
-        // View certificate indicator
+        // VIEW CERTIFICATE
         if (imagePath) {
           const view = document.createElement("span");
           view.className = "certificate-view";
@@ -293,7 +275,7 @@
       list.appendChild(item);
     });
 
-    // SOCIAL LINKS
+    // EMAIL ONLY SOCIAL LINKS
     addSocialLinks("heroSocial");
     addSocialLinks("contactSocial");
 
@@ -303,37 +285,36 @@
     }
   }
 
-  // DARK / LIGHT THEME
+  // PREMIUM DARK THEME - DEFAULT
   function setupTheme() {
     const button = $("themeToggle");
-    if (!button) return;
 
+    // Always start with dark theme.
+    document.body.classList.remove("light");
+
+    // Remove old saved light-theme preference.
     try {
-      const saved = localStorage.getItem(
-        "sanchit-portfolio-theme"
-      );
-
-      if (saved === "light") {
-        document.body.classList.add("light");
-      }
-
-      button.addEventListener("click", () => {
-        document.body.classList.toggle("light");
-
-        try {
-          localStorage.setItem(
-            "sanchit-portfolio-theme",
-            document.body.classList.contains("light")
-              ? "light"
-              : "dark"
-          );
-        } catch (error) {
-          console.warn("Theme preference could not be saved.");
-        }
-      });
+      localStorage.setItem("sanchit-portfolio-theme", "dark");
     } catch (error) {
       console.warn("Theme preference unavailable.");
     }
+
+    if (!button) return;
+
+    button.addEventListener("click", () => {
+      document.body.classList.toggle("light");
+
+      try {
+        localStorage.setItem(
+          "sanchit-portfolio-theme",
+          document.body.classList.contains("light")
+            ? "light"
+            : "dark"
+        );
+      } catch (error) {
+        console.warn("Theme preference could not be saved.");
+      }
+    });
   }
 
   // MOBILE NAVIGATION
@@ -405,3 +386,4 @@
   setupTyping();
 
 })();
+```
