@@ -1,89 +1,219 @@
+```html
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1020">
+
   <meta name="description" content="Portfolio of Sanchit Kandhare, aspiring Artificial Intelligence and Data Science Engineer.">
+
   <title>Sanchit Kandhare | AI &amp; Data Science Engineer</title>
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-<script src="./portfolioData.js?v=5" defer></script>
-<script src="./main.js?v=5" defer></script>
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Load portfolio data FIRST, then main JavaScript -->
+  <script src="./js/portfolioData.js?v=7" defer></script>
+  <script src="./js/main.js?v=7" defer></script>
 </head>
+
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- HEADER -->
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Sanchit Kandhare home">SK<span>.</span></a>
+
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
     <nav class="nav" id="nav">
-      <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
-      <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme">☼ <span>Theme</span></button>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme">
+      ☼ <span>Theme</span>
+    </button>
   </header>
 
   <main>
+
+    <!-- HOME / HERO -->
     <section class="hero section-wrap" id="home">
+
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> PERSONAL PORTFOLIO</p>
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          PERSONAL PORTFOLIO
+        </p>
+
         <p class="hello">Hello, I'm</p>
+
         <h1>SANCHIT<br><span>KANDHARE.</span></h1>
-        <p class="hero-role">AI &amp; DATA SCIENCE <span>ENGINEER</span></p>
-        <p class="typed-line">I am a <strong id="typedRole">AI &amp; Data Science Engineer</strong><i class="cursor">|</i></p>
-        <p class="hero-intro">Curious about intelligent technology, creative problem-solving and building useful digital experiences.</p>
+
+        <p class="hero-role">
+          AI &amp; DATA SCIENCE <span>ENGINEER</span>
+        </p>
+
+        <p class="typed-line">
+          I am a
+          <strong id="typedRole">AI &amp; Data Science Engineer</strong>
+          <i class="cursor">|</i>
+        </p>
+
+        <p class="hero-intro">
+          Curious about intelligent technology, creative problem-solving and building useful digital experiences.
+        </p>
+
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore Projects <span>↗</span></a>
-          <a class="button button-quiet" id="resumeButton" href="Sanchit_Kandhare_Resume.pdf" download>Download Resume ↓</a>
+          <a class="button button-primary" href="#projects">
+            Explore Projects <span>↗</span>
+          </a>
+
+          <a class="button button-quiet" id="resumeButton" href="./Sanchit_Kandhare_Resume.pdf" download>
+            Download Resume ↓
+          </a>
         </div>
+
         <div class="social-links" id="heroSocial"></div>
       </div>
+
       <div class="hero-visual">
-        <div class="photo-orbit orbit-a"></div><div class="photo-orbit orbit-b"></div>
+        <div class="photo-orbit orbit-a"></div>
+        <div class="photo-orbit orbit-b"></div>
+
         <div class="photo-frame">
-  <img id="profilePhoto" src="profile.webp" alt="Sanchit Kandhare">
-</div>
-        <div class="photo-caption"><span>SK / 01</span><span>BUILD • LEARN • CREATE</span></div>
-        <div class="float-chip chip-top">AI &amp; DS</div><div class="float-chip chip-bottom">Always learning ↗</div>
+          <img id="profilePhoto" src="./profile.webp" alt="Sanchit Kandhare">
+        </div>
+
+        <div class="photo-caption">
+          <span>SK / 01</span>
+          <span>BUILD • LEARN • CREATE</span>
+        </div>
+
+        <div class="float-chip chip-top">AI &amp; DS</div>
+        <div class="float-chip chip-bottom">Always learning ↗</div>
       </div>
-      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+
+      <a class="scroll-cue" href="#about">
+        SCROLL TO EXPLORE <span>↓</span>
+      </a>
+
     </section>
 
+    <!-- ABOUT -->
     <section class="section-wrap content-section" id="about">
-      <div class="section-heading"><p class="eyebrow">01 / INTRODUCTION</p><h2>ABOUT <span>ME</span></h2></div>
-      <div class="about-panel"><div class="about-mark">“</div><p id="aboutText"></p><div class="about-foot"><span>TECHNOLOGY</span><span>·</span><span>PROGRAMMING</span><span>·</span><span>INNOVATION</span></div></div>
+      <div class="section-heading">
+        <p class="eyebrow">01 / INTRODUCTION</p>
+        <h2>ABOUT <span>ME</span></h2>
+      </div>
+
+      <div class="about-panel">
+        <div class="about-mark">“</div>
+        <p id="aboutText"></p>
+
+        <div class="about-foot">
+          <span>TECHNOLOGY</span>
+          <span>·</span>
+          <span>PROGRAMMING</span>
+          <span>·</span>
+          <span>INNOVATION</span>
+        </div>
+      </div>
     </section>
 
+    <!-- EDUCATION -->
     <section class="section-wrap content-section" id="education">
-      <div class="section-heading"><p class="eyebrow">02 / MY JOURNEY</p><h2>EDUCA<span>TION</span></h2></div>
+      <div class="section-heading">
+        <p class="eyebrow">02 / MY JOURNEY</p>
+        <h2>EDUCA<span>TION</span></h2>
+      </div>
+
       <div class="timeline" id="educationList"></div>
     </section>
 
+    <!-- SKILLS -->
     <section class="section-wrap content-section" id="skills">
-      <div class="section-heading"><p class="eyebrow">03 / WHAT I KNOW</p><h2>TECHNICAL <span>SKILLS</span></h2></div>
+      <div class="section-heading">
+        <p class="eyebrow">03 / WHAT I KNOW</p>
+        <h2>TECHNICAL <span>SKILLS</span></h2>
+      </div>
+
       <div class="skill-grid" id="skillsList"></div>
-      <div class="subheading">PERSONAL SKILLS</div><div class="tag-cloud" id="personalSkills"></div>
+
+      <div class="subheading">PERSONAL SKILLS</div>
+      <div class="tag-cloud" id="personalSkills"></div>
     </section>
 
+    <!-- PROJECTS -->
     <section class="section-wrap content-section" id="projects">
-      <div class="section-heading"><p class="eyebrow">04 / SELECTED WORK</p><h2>FEATURED <span>PROJECTS</span></h2></div>
+      <div class="section-heading">
+        <p class="eyebrow">04 / SELECTED WORK</p>
+        <h2>FEATURED <span>PROJECTS</span></h2>
+      </div>
+
       <div class="project-grid" id="projectsList"></div>
     </section>
 
+    <!-- CERTIFICATES -->
     <section class="section-wrap content-section" id="certificates">
-      <div class="section-heading"><p class="eyebrow">05 / LEARNING & GROWTH</p><h2>CERTIFICATES &amp; <span>ACHIEVEMENTS</span></h2></div>
+      <div class="section-heading">
+        <p class="eyebrow">05 / LEARNING &amp; GROWTH</p>
+        <h2>CERTIFICATES &amp; <span>ACHIEVEMENTS</span></h2>
+      </div>
+
       <div class="certificate-grid" id="certificatesList"></div>
-      <p class="empty-note" id="certificateEmpty">Certificates will appear here as you add them in <code>js/portfolioData.js</code>.</p>
-      <div class="subheading">EXTRA-CURRICULAR ACTIVITIES</div><div class="activity-grid" id="activitiesList"></div>
+
+      <p class="empty-note" id="certificateEmpty">
+        Certificates will appear here as you add them in js/portfolioData.js.
+      </p>
+
+      <div class="subheading">EXTRA-CURRICULAR ACTIVITIES</div>
+      <div class="activity-grid" id="activitiesList"></div>
     </section>
 
+    <!-- CONTACT -->
     <section class="section-wrap content-section contact-section" id="contact">
-      <div class="section-heading"><p class="eyebrow">06 / LET'S CONNECT</p><h2>HAVE A PROJECT<br><span>IN MIND?</span></h2></div>
-      <div class="contact-panel"><p>I'm interested in learning, collaborating and exploring opportunities. Feel free to reach out.</p><a class="email-link" id="contactEmail" href="mailto:sanchitkandhare@gmail.com">sanchitkandhare@gmail.com ↗</a><div class="social-links" id="contactSocial"></div></div>
+      <div class="section-heading">
+        <p class="eyebrow">06 / LET'S CONNECT</p>
+        <h2>HAVE A PROJECT<br><span>IN MIND?</span></h2>
+      </div>
+
+      <div class="contact-panel">
+        <p>
+          I'm interested in learning, collaborating and exploring opportunities. Feel free to reach out.
+        </p>
+
+        <a class="email-link" id="contactEmail" href="mailto:sanchitkandhare@gmail.com">
+          sanchitkandhare@gmail.com ↗
+        </a>
+
+        <div class="social-links" id="contactSocial"></div>
+      </div>
     </section>
+
   </main>
-  <footer class="footer"><span>© <span id="year"></span> Sanchit Kandhare</span><span>DESIGNED TO LEARN · BUILT TO GROW</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>© <span id="year"></span> Sanchit Kandhare</span>
+    <span>DESIGNED TO LEARN · BUILT TO GROW</span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
 </body>
 </html>
+```
