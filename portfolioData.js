@@ -1,6 +1,6 @@
-
- // Edit this file to update your portfolio content.
- // Keep the structure and commas valid.
+```javascript
+// Edit this file to update your portfolio content.
+// Keep the structure and commas valid.
 
 window.portfolioData = {
   "personal": {
@@ -12,7 +12,7 @@ window.portfolioData = {
     "photo": "profile.webp",
     "resume": "Sanchit_Kandhare_Resume.pdf",
     "linkedin": "",
-    "github": "https://github.com/sanchitkandhare2007",
+    "github": "",
     "instagram": ""
   },
 
@@ -53,20 +53,11 @@ window.portfolioData = {
   "skills": [
     {
       "group": "Programming Languages",
-      "items": [
-        "C",
-        "C++",
-        "Python",
-        "SQL"
-      ]
+      "items": ["C", "C++", "Python", "SQL"]
     },
     {
       "group": "Web Development",
-      "items": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ]
+      "items": ["HTML", "CSS", "JavaScript"]
     },
     {
       "group": "Tools & Technologies",
@@ -166,3 +157,4 @@ window.portfolioData = {
     "Individual and Team Working"
   ]
 };
+```
